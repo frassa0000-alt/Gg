@@ -1,0 +1,6 @@
+{
+  "name": "efootball Coin",
+  "description": "متجر efootball Coin لشحن كوينز إي فوتبول eFootball Coins عبر الآي دي ID الرسمي وتأكيد الدفع الآمن والفواتير المعتمدة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
